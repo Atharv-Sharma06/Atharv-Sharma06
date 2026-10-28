@@ -34,7 +34,7 @@ Welcome to my profile! I'm a self-taught developer and high-school researcher wo
 ## 🔬 Research & Projects
 
 **Research** *(quant finance & LLM security)*
-- 📈 **Earnings-call language & stock returns** — does the way executives talk on earnings calls, and how far it drifts from the prior call, predict returns? Linguistic features from SEC EDGAR transcripts, tested with Fama–MacBeth regressions and standard factor controls · *preprint on [Zenodo](https://doi.org/10.5281/zenodo.21875292), in revision at NHSJS*
+- 📈 **Earnings-call language & stock returns** — does the way executives talk on earnings calls, and how far it drifts from the prior call, predict returns? Linguistic features from SEC EDGAR transcripts, tested with Fama–MacBeth regressions and standard factor controls · *preprint on [Zenodo](https://zenodo.org/records/23623484), in revision at NHSJS*
 - 🛡️ **SoK: Prompt Injection Attacks and Defenses in LLM Systems** — systematizes 71 publications, with original empirical validation · *submitted to AISec 2026*
 - 🧩 **Text-embedding stock clusters vs. GICS** — clusters companies by 10-K embeddings (sentence-transformers + KMeans/HDBSCAN) and benchmarks them against GICS sectors for predicting return co-movement, building on Hoberg & Phillips · *in progress*
 
