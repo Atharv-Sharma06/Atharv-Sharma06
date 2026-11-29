@@ -4,7 +4,7 @@
 
 **Machine Learning · Quantitative Finance · LLM Security · iOS & Web Apps**
 
-Welcome to my profile! I'm a self-taught developer and high-school researcher working where AI/ML meets quantitative finance. I've published a **preprint on earnings-call language and stock returns**, written a **systematic review of prompt-injection attacks and defenses**, and I'm on the **engineering team at [Moonshot Computer](https://moonshot.computer)** (YC S26), where I work on Her, Moonshot's voice agent.
+Welcome to my profile! I'm a self-taught developer and high-school researcher working where AI/ML meets quantitative finance. I've published a **preprint on earnings-call language and stock returns**, written a **systematic review of prompt-injection attacks and defenses**, and I was on the **engineering team at [Moonshot Computer](https://moonshot.computer)** (YC S26), where I work on Her, Moonshot's voice agent.
 
 ---
 
